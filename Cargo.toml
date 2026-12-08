@@ -21,11 +21,9 @@ serde = { version = "=1.0.229", features = ["derive"] }
 serde_json = { version = "=1.0.157", features = ["preserve_order"] }
 rumqttc = { version = "=0.25.1", default-features = false }
 anyhow = "=1.0.105"
-palette = { version = "=0.7.7", features = ["serializing"] }
 log = "=0.4.35"
 futures = "=0.3.34"
 config = "=0.15.27"
-byteorder = "=1.5.1"
 reqwest = { version = "=0.13.5", default-features = false, features = [
 	"json",
 ] }
